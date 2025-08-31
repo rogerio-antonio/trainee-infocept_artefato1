@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Metadados do documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rogério Antônio de Oliveira - Apresentação Pessoal</title>
+    
+    <!-- Link para CSS externo -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Cabeçalho principal com foto e nome -->
+        <header>
+            <!-- Exemplo de imagem (usando placeholder) -->
+            <img src="assets/images/eu.png" 
+                 alt="Foto de perfil de Rogério Antônio de Oliveira" 
+                 class="foto-perfil"
+                 id="fotoPerfil">
+            
+            <!-- Título principal - nome -->
+            <h1 id="nomeUsuario">Rogério Antônio de Oliveira</h1>
+            
+            <!-- Subtítulo -->
+            <h2>Desenvolvedor Web em Formação</h2>
+        </header>
+
+        <!-- Separador visual -->
+        <hr>
+
+        <!-- Seção de contatos -->
+        <section>
+            <h2>Contatos</h2>
+            <div class="contatos">
+                <!-- Elementos inline dentro de parágrafos (bloco) -->
+                <p><strong>Email:</strong> <a href="mailto:rogeriotechai@gmail.com">rogeriotechai@gmail.com</a></p>
+                <p><strong>Telefone:</strong> <a href="tel:+5531995194376">(31) 99519-4376</a></p>
+                <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/rogerio-antonio-oliveira" target="_blank">linkedin.com/in/rogerio-antonio-oliveira</a></p>
+                <p><strong>GitHub:</strong> <a href="https://github.com/rogerio-antonio" target="_blank">github.com/rogerio-antonio</a></p>
+                <p><strong>Cidade:</strong> Viçosa, MG - Brasil</p>
+            </div>
+        </section>
+
+        <!-- Separador visual -->
+        <hr>
+
+        <!-- Seção sobre mim -->
+        <section>
+            <h2>Sobre Mim</h2>
+            
+            <!-- Parágrafo de apresentação -->
+            <p>
+                Olá! Meu nome é <strong>Rogério Antônio de Oliveira</strong> e sou apaixonado por tecnologia e desenvolvimento web. 
+                Atualmente estou estudando programação e me dedicando a aprender as tecnologias fundamentais 
+                da web como <em>HTML</em>, <em>CSS</em> e <em>JavaScript</em>.
+            </p>
+            
+            <p>
+                Tenho 54 anos e sou formado em Engenharia Florestal, mas decidi fazer uma transição de carreira 
+                para a área de tecnologia. Acredito que a programação é uma ferramenta poderosa para 
+                resolver problemas e criar soluções inovadoras.
+            </p>
+            
+            <!-- Quebra de linha para exemplo -->
+            <p>
+                Meus hobbies incluem:<br>
+                • Ler livros de ficção científica<br>
+                • Jogar videogames<br>
+                • Praticar corrida<br>
+                • Aprender idiomas
+            </p>
+
+            <!-- Botão interativo -->
+            <button id="btnMostrarMais" class="btn-interativo">
+                Mostrar mais informações
+            </button>
+            
+            <!-- Conteúdo adicional (inicialmente oculto) -->
+            <div id="infoAdicional" class="info-adicional oculto">
+                <p>
+                    <strong>Formação complementar:</strong> Estou fazendo cursos online de desenvolvimento web,
+                    incluindo HTML5, CSS3, JavaScript,  Python e PHP.
+                </p>
+                <p>
+                    <strong>Projetos pessoais:</strong> Tenho desenvolvido pequenos projetos para praticar,
+                    incluindo calculadoras, jogos simples e páginas responsivas.
+                </p>
+            </div>
+        </section>
+
+        <!-- Separador visual -->
+        <hr>
+
+        <!-- Seção de objetivos -->
+        <section>
+            <h2>Objetivos Profissionais</h2>
+            
+            <p>
+                Meu objetivo é me tornar um <strong>desenvolvedor full-stack</strong> competente e contribuir 
+                para projetos que tenham impacto positivo na sociedade. Estou sempre em busca de novos 
+                conhecimentos e desafios que me permitam crescer profissionalmente.
+            </p>
+            
+            <p>
+                No momento, estou focado em dominar as tecnologias front-end e, em seguida, 
+                pretendo me aprofundar em desenvolvimento back-end e banco de dados.
+            </p>
+        </section>
+
+        <!-- Separador visual -->
+        <hr>
+
+        <!-- Seção com formulário de contato -->
+        <section>
+            <h2>Entre em Contato</h2>
+            <form id="formContato" class="form-contato">
+                <div class="campo-form">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                
+                <div class="campo-form">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="campo-form">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+            </form>
+            
+            <!-- Mensagem de confirmação (inicialmente oculta) -->
+            <div id="mensagemConfirmacao" class="mensagem-sucesso oculto">
+                <p>✅ Mensagem enviada com sucesso! Obrigado pelo contato.</p>
+            </div>
+        </section>
+
+        <!-- Separador visual -->
+        <hr>
+
+        <!-- Rodapé -->
+        <footer>
+            <p>
+                <strong>Rogério Antônio de oliveira</strong> - Desenvolvedor Web em Formação<br>
+                <small>Última atualização: <span id="dataAtualizacao"></span></small>
+            </p>
+            
+            <!-- Link de email com texto explicativo -->
+            <p>
+                <a href="mailto:rogeriotechai@gmail.com?subject=Contato via Site Pessoal">
+                    📧 Enviar email direto
+                </a>
+            </p>
+        </footer>
+    </div>
+
+    <!-- Link para JavaScript externo -->
+    <script src="js/script.js"></script>
+    
+    <!-- Comentário: Arquivos externos carregados -->
+    <!-- CSS: styles.css -->
+    <!-- JavaScript: script.js -->
+    
+</body>
+</html>
